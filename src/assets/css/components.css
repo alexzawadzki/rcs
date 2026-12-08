@@ -180,5 +180,7 @@
 /* Photos (photos.json, rendered by the photo macro) */
 .photo { width: 100%; height: auto; background: var(--linen); border-radius: var(--radius-l); }
 .photo-stack { display: grid; gap: var(--space-xl); }
+.photo-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-s); padding: 0; list-style: none; }
+.photo-row .photo { border-radius: var(--radius-m); }
 .photo--wide { aspect-ratio: 16 / 9; object-fit: cover; }
 .feature-card-photo { aspect-ratio: 16 / 9; margin-bottom: var(--space-s); object-fit: cover; border-radius: var(--radius-m); }

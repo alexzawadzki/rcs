@@ -43,6 +43,14 @@ layout: layouts/base.njk
         </ul>
       </section>
 
+      {%- if service.gallery %}
+      <ul class="photo-row" role="list">
+        {%- for key in service.gallery %}
+        <li>{{ photo(photos, key, "(min-width: 960px) 240px, 33vw") }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+
       {%- if service.scheduling %}
       <section class="schedule-note" aria-labelledby="schedule-title">
         {{ icon("calendar") }}

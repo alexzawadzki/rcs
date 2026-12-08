@@ -34,7 +34,7 @@ Cloudflare Workers Builds (Worker `rcs`, account `Renatas Cleaning Service`, id 
 - Service pages come from `services.json` via pagination (`src/services/service.njk` + `layouts/service.njk`); add a service by adding an entry (tests enforce required fields and lengths).
 - CSS load order: `tokens.css` → `base.css` → `components.css` → `pages.css`. Reference CSS/JS/icons through the `assetUrl` filter (adds `?v=<hash>`); never hardcode those paths.
 - Icons live in `src/assets/icons/sprite.svg` and render through the `icon(name)` macro.
-- Photos are listed in `src/_data/photos.json` (Unsplash id, crop ratio, widths, alt text, photographer, source page) and render through the `photo(photos, key, sizes)` macro. `npm run photos` downloads the WebP files into `src/assets/photos/`. Services pick theirs with `photo` (and `cardPhoto` for the two featured ones).
+- Photos are listed in `src/_data/photos.json` (Unsplash id, crop ratio, widths, alt text, photographer, source page) and render through the `photo(photos, key, sizes)` macro. `npm run photos` downloads the WebP files into `src/assets/photos/`. Services pick theirs with `photo` (and `cardPhoto` for the two featured ones); an optional `gallery` of three keys adds a small photo row lower on the service page.
 
 ## Brand
 

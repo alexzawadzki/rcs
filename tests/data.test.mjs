@@ -50,6 +50,7 @@ for (const service of services) {
     service.related.forEach((slug) => assert.ok(services.some((s) => s.slug === slug), `unknown related ${slug}`));
     assert.ok(photos[service.photo], `unknown photo ${service.photo}`);
     if (service.featured) assert.ok(photos[service.cardPhoto], `unknown cardPhoto ${service.cardPhoto}`);
+    (service.gallery ?? []).forEach((key) => assert.ok(photos[key], `unknown gallery photo ${key}`));
   });
 }
 

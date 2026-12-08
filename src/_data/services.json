@@ -38,8 +38,9 @@
   },
   {
     "slug": "commercial-cleaning",
-    "photo": "office-desks",
-    "cardPhoto": "desk-clean",
+    "photo": "clinic-hallway-mop",
+    "cardPhoto": "glass-offices",
+    "gallery": ["office-desks", "conference-room", "lobby-reception"],
     "name": "Commercial Cleaning",
     "icon": "building",
     "category": "commercial",
@@ -244,7 +245,8 @@
   },
   {
     "slug": "post-construction-cleaning",
-    "photo": "bright-kitchen",
+    "photo": "renovation-kitchen",
+    "gallery": ["renovation-debris", "tools-windowsill", "paint-roller"],
     "name": "Post-Construction Cleaning",
     "icon": "hammer",
     "category": "specialty",

@@ -202,7 +202,7 @@ confirm with a printer proof).
 |---|---|---|
 | `/` | house cleaning / cleaning service Hartford County CT | Hero, trust, services overview, reviews, area, CTA |
 | `/services/` | cleaning services Hartford CT | Hub linking all 8 |
-| `/services/house-cleaning/` | house cleaning, maid service Hartford County | Weekly/bi-weekly/monthly; what's included |
+| `/services/house-cleaning/` | house cleaning Hartford County | Weekly/bi-weekly/monthly; what's included |
 | `/services/commercial-cleaning/` | office / commercial cleaning Hartford CT | Offices, medical offices, retail |
 | `/services/deep-cleaning/` | deep cleaning service Hartford CT | Checklist, when to book |
 | `/services/move-in-move-out-cleaning/` | move-out cleaning CT | |

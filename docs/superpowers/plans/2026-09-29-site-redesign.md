@@ -532,7 +532,7 @@ Expected: FAIL — `ENOENT ... src/_data/services.json`.
 
 ```json file=src/_data/serviceGroups.json
 [
-  { "key": "residential", "label": "For your home", "intro": "Recurring maid service, deep cleans and move-outs for houses, condos and apartments." },
+  { "key": "residential", "label": "For your home", "intro": "Recurring house cleaning, deep cleans and move-outs for houses, condos and apartments." },
   { "key": "commercial", "label": "For your business", "intro": "Office and commercial cleaning on a schedule that works around your business." },
   { "key": "specialty", "label": "Specialty cleaning", "intro": "Windows, carpets and post-construction cleanup for homes and businesses." }
 ]
@@ -547,12 +547,12 @@ Expected: FAIL — `ENOENT ... src/_data/services.json`.
     "category": "residential",
     "featured": true,
     "metaTitle": "House Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "House cleaning & maid service in Hartford County, CT: weekly, bi-weekly or monthly. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
-    "h1": "House Cleaning & Maid Service in Hartford County, CT",
+    "metaDescription": "Recurring and one-time house cleaning in Hartford County, CT: weekly, bi-weekly or monthly. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
+    "h1": "House Cleaning in Hartford County, CT",
     "summary": "Recurring or one-time home cleaning: dusting, vacuuming, mopping, kitchens and bathrooms, done with real attention to detail.",
     "intro": [
       "For more than 25 years, Renata's Cleaning Service has kept homes across Hartford County clean, calm and cared for. Our house cleaning is thorough by habit: we move objects to dust the surfaces underneath them, not around them, and put everything back where it belongs.",
-      "Choose weekly, bi-weekly or monthly maid service, or book a one-time clean. Most of our residential clients prefer bi-weekly visits, and we're happy to build a schedule around your household."
+      "Choose weekly, bi-weekly or monthly cleaning, or book a one-time clean. Most of our residential clients prefer bi-weekly visits, and we're happy to build a schedule around your household."
     ],
     "included": [
       "Vacuuming all floors and carpets",
@@ -2715,7 +2715,7 @@ description: "House cleaning, office cleaning & deep cleaning in Hartford County
     <div>
       <p class="eyebrow">Service area</p>
       <h2>Proudly serving Hartford County</h2>
-      <p class="lead">House cleaning, maid service and commercial cleaning in these towns and the surrounding communities.</p>
+      <p class="lead">House cleaning and commercial cleaning in these towns and the surrounding communities.</p>
       <p class="section-foot"><a class="btn btn-outline" href="/service-area/">See our service area</a></p>
     </div>
     <ul class="town-chips" role="list">

@@ -23,7 +23,7 @@
   box-shadow: var(--shadow-m);
 }
 .hero-arch::after { content: ""; position: absolute; inset: 14px; border: 1px solid var(--on-dark-line); border-radius: inherit; }
-.hero-arch .logo-mark { width: 60%; height: auto; }
+.hero-arch .photo { position: absolute; inset: 0; height: 100%; object-fit: cover; border-radius: 0; }
 .hero-card {
   position: absolute; left: -1.25rem; bottom: 1.75rem;
   display: grid; gap: 0.55rem; padding: 1rem 1.25rem; list-style: none;

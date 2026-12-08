@@ -3,7 +3,7 @@ layout: layouts/base.njk
 title: "House & Office Cleaning in Central CT | Renata's"
 description: "House & office cleaning in Hartford, New Haven & Middlesex counties, CT. Family-owned, 25+ years, insured & bonded. Free quote: (860) 796-5222."
 ---
-{% from "partials/macros.njk" import icon, stars, serviceCard %}
+{% from "partials/macros.njk" import icon, stars, serviceCard, photo %}
 {% from "partials/logo-mark.njk" import logoMark %}
 <section class="hero">
   <div class="container hero-grid">
@@ -21,7 +21,7 @@ description: "House & office cleaning in Hartford, New Haven & Middlesex countie
       </div>
     </div>
     <div class="hero-art">
-      <div class="hero-arch" aria-hidden="true">{{ logoMark("logo-mark--reversed") }}</div>
+      <div class="hero-arch">{{ photo(photos, "living-room-arch", "(min-width: 960px) 440px, 340px", "", true) }}</div>
       <ul class="hero-card" role="list">
         <li>{{ icon("shield") }}Insured &amp; bonded</li>
         <li>{{ icon("award") }}25+ years of experience</li>
@@ -54,6 +54,7 @@ description: "House & office cleaning in Hartford, New Haven & Middlesex countie
       {%- set isCommercial = s.category == "commercial" %}
       <article class="feature-card{% if isCommercial %} feature-card--dark{% endif %}">
         {{ logoMark("feature-card-petal" ~ (" logo-mark--reversed" if isCommercial else "")) }}
+        {{ photo(photos, s.cardPhoto, "(min-width: 768px) 520px, 100vw", "feature-card-photo") }}
         <span class="icon-badge">{{ icon(s.icon) }}</span>
         <p class="eyebrow">{%- for g in serviceGroups %}{% if g.key == s.category %}{{ g.cardLabel }}{% endif %}{% endfor %}</p>
         <h3><a href="/services/{{ s.slug }}/">{{ s.name }}</a></h3>
@@ -69,7 +70,7 @@ description: "House & office cleaning in Hartford, New Haven & Middlesex countie
 </section>
 
 <section class="section section--linen">
-  <div class="container split">
+  <div class="container split split--top">
     <div>
       <p class="eyebrow">The Renata’s difference</p>
       <h2>Clean you can see in the details</h2>
@@ -81,11 +82,14 @@ description: "House & office cleaning in Hartford, New Haven & Middlesex countie
       </ul>
     </div>
     {%- set spotlight = reviews.testimonials[0] %}
-    <figure class="testimonial testimonial--feature">
-      {{ stars(spotlight.rating ~ " out of 5 stars") }}
-      <blockquote><p>{{ spotlight.text }}</p></blockquote>
-      <figcaption>{{ spotlight.author }}, {{ reviews.platform }} review</figcaption>
-    </figure>
+    <div class="photo-stack">
+      {{ photo(photos, "vacuum-upholstery", "(min-width: 960px) 560px, 100vw", "photo--wide") }}
+      <figure class="testimonial testimonial--feature">
+        {{ stars(spotlight.rating ~ " out of 5 stars") }}
+        <blockquote><p>{{ spotlight.text }}</p></blockquote>
+        <figcaption>{{ spotlight.author }}, {{ reviews.platform }} review</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 

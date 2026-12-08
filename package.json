@@ -11,7 +11,8 @@
     "test": "node --test \"tests/*.test.mjs\"",
     "check": "npm run build && npm test",
     "brand:fonts": "node scripts/brand/fetch-fonts.mjs",
-    "brand": "node scripts/brand/build-brand.mjs"
+    "brand": "node scripts/brand/build-brand.mjs",
+    "photos": "node scripts/photos/fetch-photos.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6",

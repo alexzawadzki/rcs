@@ -176,3 +176,9 @@
 }
 .town-chips a:hover { border-color: var(--iris); color: var(--iris); }
 .town-chips .icon { width: 1rem; height: 1rem; color: var(--iris); }
+
+/* Photos (photos.json, rendered by the photo macro) */
+.photo { width: 100%; height: auto; background: var(--linen); border-radius: var(--radius-l); }
+.photo-stack { display: grid; gap: var(--space-xl); }
+.photo--wide { aspect-ratio: 16 / 9; object-fit: cover; }
+.feature-card-photo { aspect-ratio: 16 / 9; margin-bottom: var(--space-s); object-fit: cover; border-radius: var(--radius-m); }

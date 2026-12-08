@@ -1,6 +1,8 @@
 [
   {
     "slug": "house-cleaning",
+    "photo": "stairs-caddy",
+    "cardPhoto": "sink-wipe",
     "name": "House Cleaning",
     "icon": "home",
     "category": "residential",
@@ -36,6 +38,8 @@
   },
   {
     "slug": "commercial-cleaning",
+    "photo": "office-desks",
+    "cardPhoto": "desk-clean",
     "name": "Commercial Cleaning",
     "icon": "building",
     "category": "commercial",
@@ -72,6 +76,7 @@
   },
   {
     "slug": "deep-cleaning",
+    "photo": "marble-bathroom",
     "name": "Deep Cleaning",
     "icon": "sparkle",
     "category": "residential",
@@ -105,6 +110,7 @@
   },
   {
     "slug": "move-in-move-out-cleaning",
+    "photo": "kitchen-island",
     "name": "Move-In / Move-Out Cleaning",
     "icon": "box",
     "category": "residential",
@@ -139,6 +145,7 @@
   },
   {
     "slug": "condo-apartment-cleaning",
+    "photo": "open-living-room",
     "name": "Condo & Apartment Cleaning",
     "icon": "apartment",
     "category": "residential",
@@ -171,6 +178,7 @@
   },
   {
     "slug": "window-cleaning",
+    "photo": "window-cleaners",
     "name": "Window Cleaning",
     "icon": "window",
     "category": "specialty",
@@ -203,6 +211,7 @@
   },
   {
     "slug": "carpet-cleaning",
+    "photo": "living-room-sofa",
     "name": "Carpet Cleaning",
     "icon": "carpet",
     "category": "specialty",
@@ -235,6 +244,7 @@
   },
   {
     "slug": "post-construction-cleaning",
+    "photo": "bright-kitchen",
     "name": "Post-Construction Cleaning",
     "icon": "hammer",
     "category": "specialty",

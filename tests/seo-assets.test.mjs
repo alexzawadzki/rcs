@@ -52,7 +52,7 @@ test("_headers sets security headers on every path", () => {
 
 test("_headers caches only content-hashed assets immutably", () => {
   const rules = headerRules(readSiteFile("_headers"));
-  ["/assets/css/*", "/assets/js/*", "/assets/icons/*"].forEach((path) => {
+  ["/assets/css/*", "/assets/js/*", "/assets/icons/*", "/assets/photos/*"].forEach((path) => {
     assert.ok(rules.get(path)?.includes(IMMUTABLE), path);
   });
   assert.ok(!rules.has("/assets/*"), "never mark all of /assets/ immutable");

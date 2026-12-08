@@ -6,7 +6,7 @@ breadcrumbs:
   - label: About
     url: /about/
 ---
-{% from "partials/macros.njk" import icon, stars %}
+{% from "partials/macros.njk" import icon, stars, photo %}
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow">Our story</p>
@@ -33,9 +33,12 @@ breadcrumbs:
 
 <section class="section section--linen">
   <div class="container split split--top">
-    <div>
-      <p class="eyebrow">Our standards</p>
-      <h2>How we take care of your space</h2>
+    <div class="photo-stack">
+      <div>
+        <p class="eyebrow">Our standards</p>
+        <h2>How we take care of your space</h2>
+      </div>
+      {{ photo(photos, "amber-bottles", "(min-width: 960px) 560px, 100vw") }}
     </div>
     <ul class="checklist" role="list">
       <li>{{ icon("check") }}<span>We move objects to clean beneath them and never just dust around them.</span></li>

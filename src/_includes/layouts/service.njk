@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 ---
-{% from "partials/macros.njk" import icon, serviceCard %}
+{% from "partials/macros.njk" import icon, serviceCard, photo %}
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow">{%- for g in serviceGroups %}{% if g.key == service.category %}{{ g.eyebrow }}{% endif %}{% endfor %}</p>
@@ -22,6 +22,8 @@ layout: layouts/base.njk
         <p>{{ paragraph }}</p>
         {%- endfor %}
       </div>
+
+      {{ photo(photos, service.photo, "(min-width: 960px) 760px, 100vw") }}
 
       <section class="included-card" aria-labelledby="included-title">
         <h2 id="included-title">What’s included</h2>

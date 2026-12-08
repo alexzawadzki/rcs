@@ -16,3 +16,11 @@
   <span class="card-link" aria-hidden="true">Learn more {{ icon("arrow-right") }}</span>
 </article>
 {%- endmacro %}
+
+{# Responsive photo from photos.json. `sizes` is the rendered width; pass eager=true only above the fold. #}
+{% macro photo(photos, key, sizes, extraClass="", eager=false) -%}
+{%- set p = photos[key] -%}
+{%- set largest = p.widths | last -%}
+<img class="photo{% if extraClass %} {{ extraClass }}{% endif %}" src="{{ ('/assets/photos/' ~ key ~ '-' ~ largest ~ '.webp') | assetUrl }}" srcset="
+  {%- for w in p.widths %}{{ ('/assets/photos/' ~ key ~ '-' ~ w ~ '.webp') | assetUrl }} {{ w }}w{{ ", " if not loop.last }}{% endfor %}" sizes="{{ sizes }}" width="{{ largest }}" height="{{ (largest * p.ratio[1] / p.ratio[0]) | round }}" alt="{{ p.alt }}" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}

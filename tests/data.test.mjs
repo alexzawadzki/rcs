@@ -6,6 +6,7 @@ const services = readJson("src/_data/services.json");
 const groups = readJson("src/_data/serviceGroups.json");
 const towns = readJson("src/_data/towns.json");
 const counties = readJson("src/_data/counties.json");
+const photos = readJson("src/_data/photos.json");
 const faqs = readJson("src/_data/faqs.json");
 const reviews = readJson("src/_data/reviews.json");
 const brand = readJson("src/_data/brand.json");
@@ -47,6 +48,8 @@ for (const service of services) {
     assert.ok(service.related.length >= 3, "at least 3 related services");
     assert.ok(!service.related.includes(service.slug), "related must not include itself");
     service.related.forEach((slug) => assert.ok(services.some((s) => s.slug === slug), `unknown related ${slug}`));
+    assert.ok(photos[service.photo], `unknown photo ${service.photo}`);
+    if (service.featured) assert.ok(photos[service.cardPhoto], `unknown cardPhoto ${service.cardPhoto}`);
   });
 }
 

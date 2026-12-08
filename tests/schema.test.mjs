@@ -4,6 +4,7 @@ import { loadPages, isIndexable, getJsonLdBlocks, getGraph, hasType, readJson, S
 
 const pages = loadPages();
 const towns = readJson("src/_data/towns.json");
+const counties = readJson("src/_data/counties.json");
 const BUSINESS_ID = `${SITE_URL}/#business`;
 const HTML_ENTITY = /&(?:#\d+|#x[0-9a-f]+|[a-z]+);/i;
 
@@ -17,7 +18,7 @@ describe("structured data", () => {
       assert.ok(business, "business node missing");
       assert.equal(business.name, "Renata's Cleaning Service");
       assert.equal(business.telephone, "+18607965222");
-      assert.equal(business.areaServed.length, towns.length);
+      assert.equal(business.areaServed.length, towns.length + counties.length);
     });
   }
 

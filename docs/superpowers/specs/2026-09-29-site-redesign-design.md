@@ -53,7 +53,8 @@ Cloudflare Pages.
   - Email replies within 24 hours; call or text anytime
   - Service area: Hartford, West Hartford, Farmington, Avon, Simsbury, Canton,
     Bristol, New Britain, Glastonbury, Manchester, Wethersfield, Rocky Hill,
-    and surrounding Hartford County
+    and surrounding Hartford County; plus New Haven County and Middlesex
+    County (added 2026-12-08, no individual towns confirmed for those two)
   - Rating 4.6 from 11 Google reviews; the 3 existing testimonials verbatim
 - Service-page copy may **describe** what a service typically covers
   (e.g., a deep-clean checklist) but must not claim certifications, equipment

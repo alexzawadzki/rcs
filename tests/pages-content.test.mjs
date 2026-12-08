@@ -4,12 +4,23 @@ import { readJson, readSiteFile, getIds, getInnerTexts, visibleText } from "./he
 
 const site = readJson("src/_data/site.json");
 const towns = readJson("src/_data/towns.json");
+const counties = readJson("src/_data/counties.json");
 const reviews = readJson("src/_data/reviews.json");
 const faqs = readJson("src/_data/faqs.json");
 
 test("service area has an anchor card for every town", () => {
   const ids = getIds(readSiteFile("service-area/index.html"));
   towns.forEach((t) => assert.ok(ids.has(t.slug), t.slug));
+});
+
+test("service area names every county and gives each an anchor card", () => {
+  const html = readSiteFile("service-area/index.html");
+  const ids = getIds(html);
+  const text = visibleText(html);
+  counties.forEach((c) => {
+    assert.ok(ids.has(c.slug), c.slug);
+    assert.ok(text.includes(c.name), c.name);
+  });
 });
 
 test("reviews page shows every testimonial and links to Google", () => {

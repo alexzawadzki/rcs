@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
-title: "Cleaning Service Area: Hartford County, CT | Renata's"
-description: "House and office cleaning in Hartford, West Hartford, Farmington, Avon, Simsbury, Glastonbury, Manchester and more of Hartford County, CT."
+title: "Service Area: Hartford, New Haven & Middlesex | Renata's"
+description: "House and office cleaning across Hartford, New Haven and Middlesex counties, CT, including Hartford, West Hartford, Farmington and Glastonbury."
 breadcrumbs:
   - label: Service Area
     url: /service-area/
@@ -10,8 +10,8 @@ breadcrumbs:
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow">Service area</p>
-    <h1>Cleaning Services Across Hartford County, CT</h1>
-    <p class="lead">We clean homes and businesses in {{ towns | length }} {{ site.county }} towns and the surrounding communities. Not sure if we reach you? Just ask.</p>
+    <h1>Cleaning Services Across Hartford, New Haven &amp; Middlesex Counties, CT</h1>
+    <p class="lead">We clean homes and businesses across {{ counties | countyList }} in {{ site.regionName }}. Not sure if we reach you? Just ask.</p>
     <div class="btn-row">
       <a class="btn btn-primary" href="tel:{{ site.phone.tel }}">{{ icon("phone") }}Call {{ site.phone.display }}</a>
       <a class="btn btn-outline" href="/contact/">Get a free quote</a>
@@ -19,12 +19,32 @@ breadcrumbs:
   </div>
 </section>
 
-<section class="section">
+<section class="section" aria-labelledby="counties-title">
   <div class="container">
+    <div class="section-head">
+      <h2 id="counties-title">Counties we serve</h2>
+    </div>
+    <div class="town-grid">
+      {%- for c in counties %}
+      <article class="town-card" id="{{ c.slug }}">
+        <h3>{{ icon("map-pin") }}{{ c.name }}</h3>
+        <p>{{ c.note }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--mist" aria-labelledby="towns-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="towns-title">Towns we serve in {{ site.county }}</h2>
+      <p class="lead">Plus the surrounding communities. If your town is not listed, call or text and we will let you know.</p>
+    </div>
     <div class="town-grid">
       {%- for t in towns %}
       <article class="town-card" id="{{ t.slug }}">
-        <h2>{{ icon("map-pin") }}{{ t.name }}</h2>
+        <h3>{{ icon("map-pin") }}{{ t.name }}</h3>
         <p>{{ t.note }}</p>
       </article>
       {%- endfor %}

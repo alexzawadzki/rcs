@@ -9,7 +9,7 @@
           <span class="brand-text"><span class="brand-name">Renata’s</span><span class="brand-sub">Cleaning Service</span></span>
         </a>
         <p class="footer-tagline">{{ site.tagline }}</p>
-        <p>Family-owned house and commercial cleaning serving {{ site.county }}, {{ site.regionName }} for more than 25 years. Fully insured &amp; bonded.</p>
+        <p>Family-owned house and commercial cleaning for more than 25 years, serving {{ counties | countyList }} in {{ site.regionName }}. Fully insured &amp; bonded.</p>
       </div>
       <nav aria-label="Services">
         <h2 class="footer-title">Services</h2>
@@ -35,7 +35,7 @@
           <li><a href="tel:{{ site.phone.tel }}">{{ icon("phone") }}{{ site.phone.display }}</a></li>
           <li><a href="sms:{{ site.phone.sms }}">{{ icon("message") }}Text us</a></li>
           <li><a href="mailto:{{ site.email }}">{{ icon("mail") }}{{ site.email }}</a></li>
-          <li>{{ icon("map-pin") }}Serving {{ site.county }}, {{ site.region }}</li>
+          <li>{{ icon("map-pin") }}Serving {{ counties | countyList }}, {{ site.region }}</li>
         </ul>
       </div>
     </div>

@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: "House & Office Cleaning in Hartford County, CT | Renata's"
-description: "House cleaning, office cleaning & deep cleaning in Hartford County, CT. Family-owned, 25+ years, insured & bonded. Free quote: (860) 796-5222."
+description: "House & office cleaning in Hartford, New Haven & Middlesex counties, CT. Family-owned, 25+ years, insured & bonded. Free quote: (860) 796-5222."
 ---
 {% from "partials/macros.njk" import icon, stars, serviceCard %}
 {% from "partials/logo-mark.njk" import logoMark %}
@@ -17,7 +17,7 @@ description: "House cleaning, office cleaning & deep cleaning in Hartford County
       </div>
       <div class="hero-meta">
         <a class="rating-chip" href="/reviews/">{{ stars("Rated " ~ reviews.ratingValue ~ " out of 5") }}<span><strong>{{ reviews.ratingValue }}</strong> from {{ reviews.reviewCount }} Google reviews</span></a>
-        <span>{{ icon("map-pin") }}Serving {{ site.county }} &amp; nearby towns</span>
+        <span>{{ icon("map-pin") }}Serving {{ counties | countyList }}</span>
       </div>
     </div>
     <div class="hero-art">
@@ -127,8 +127,8 @@ description: "House cleaning, office cleaning & deep cleaning in Hartford County
   <div class="container split">
     <div>
       <p class="eyebrow">Service area</p>
-      <h2>Proudly serving Hartford County</h2>
-      <p class="lead">House cleaning and commercial cleaning in these towns and the surrounding communities.</p>
+      <h2>Proudly serving {{ counties | countyList }}</h2>
+      <p class="lead">House cleaning and commercial cleaning for homes and businesses, including these towns and the surrounding communities.</p>
       <p class="section-foot"><a class="btn btn-outline" href="/service-area/">See our service area</a></p>
     </div>
     <ul class="town-chips" role="list">

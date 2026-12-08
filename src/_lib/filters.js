@@ -62,6 +62,14 @@ export function serviceBySlug(services, slug) {
   return match;
 }
 
+// ["Hartford County", "New Haven County"] -> "Hartford and New Haven counties".
+export function countyList(counties) {
+  const names = counties.map((county) => county.name);
+  if (names.length < 2) return names.join("");
+  const short = names.map((name) => name.replace(/ County$/, ""));
+  return `${short.slice(0, -1).join(", ")} and ${short.at(-1)} counties`;
+}
+
 export function whereCategory(services, category) {
   return services.filter((service) => service.category === category);
 }

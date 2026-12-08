@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: "Contact Us for a Free Cleaning Quote | Renata's"
-description: "Call or text (860) 796-5222 or email Renata@renatascleaning.com for a free, no-obligation cleaning quote anywhere in Hartford County, CT."
+description: "Call or text (860) 796-5222 or email Renata@renatascleaning.com for a free cleaning quote in Hartford, New Haven or Middlesex County, CT."
 hideCta: true
 breadcrumbs:
   - label: Contact
@@ -51,7 +51,7 @@ breadcrumbs:
       </div>
       <div class="stack">
         <h2>Where we clean</h2>
-        <p class="lead">Homes and businesses across {{ site.county }} and the surrounding communities.</p>
+        <p class="lead">Homes and businesses across {{ counties | countyList }}, including these towns and the surrounding communities.</p>
         <ul class="town-chips" role="list">
           {%- for t in towns %}
           <li><a href="/service-area/#{{ t.slug }}">{{ icon("map-pin") }}{{ t.name }}</a></li>

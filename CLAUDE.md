@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Multi-page static website for **Renata's Cleaning Service**, a family-owned residential and commercial cleaning company in Hartford County, CT. Live at `renatascleaning.com`, hosted as a static-assets Cloudflare Worker in the **Renatas Cleaning Service** Cloudflare account.
+Multi-page static website for **Renata's Cleaning Service**, a family-owned residential and commercial cleaning company based in Hartford County, CT, serving Hartford, New Haven and Middlesex counties. Live at `renatascleaning.com`, hosted as a static-assets Cloudflare Worker in the **Renatas Cleaning Service** Cloudflare account.
 
 ## Commands
 
@@ -27,7 +27,7 @@ Cloudflare Workers Builds (Worker `rcs`, account `Renatas Cleaning Service`, id 
 ## Architecture
 
 - Eleventy 3 + Nunjucks. Source in `src/`, output in `_site/` (gitignored).
-- `src/_data/*.json` is the single source of truth: `site` (name, phone, email, Ads ID), `services` (8 service pages), `serviceGroups`, `towns`, `faqs`, `reviews`, `brand` (colors), `nav`.
+- `src/_data/*.json` is the single source of truth: `site` (name, phone, email, Ads ID), `services` (8 service pages), `serviceGroups`, `towns` (Hartford County towns), `counties` (counties served), `faqs`, `reviews`, `brand` (colors), `nav`.
 - `src/_lib/filters.js` and `src/_lib/schema.js` are pure, unit-tested modules registered in `eleventy.config.js`.
 - `src/_includes/layouts/base.njk` renders every `<head>` (SEO meta, Google Ads tag `AW-17838655328`, one JSON-LD `@graph`), header, CTA band, footer and mobile call bar. Pages set `title`, `description`, `breadcrumbs`, and optionally `noindex`, `hideCta`, `faqSchema`.
 - Service pages come from `services.json` via pagination (`src/services/service.njk` + `layouts/service.njk`); add a service by adding an entry (tests enforce required fields and lengths).

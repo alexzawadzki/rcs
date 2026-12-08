@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  jsonLd, absoluteUrl, isoDate, createAssetUrl, serviceBySlug, whereCategory, sitemapPages,
+  jsonLd, absoluteUrl, isoDate, createAssetUrl, serviceBySlug, whereCategory, countyList, sitemapPages,
 } from "../src/_lib/filters.js";
 
 test("jsonLd escapes < so a string cannot close the script tag", () => {
@@ -45,6 +45,16 @@ test("whereCategory filters without mutating", () => {
   const services = [{ slug: "a", category: "x" }, { slug: "b", category: "y" }];
   assert.deepEqual(whereCategory(services, "x").map((s) => s.slug), ["a"]);
   assert.equal(services.length, 2);
+});
+
+test("countyList joins county names into one phrase", () => {
+  const county = (name) => ({ name: `${name} County` });
+  assert.equal(countyList([county("Hartford")]), "Hartford County");
+  assert.equal(countyList([county("Hartford"), county("New Haven")]), "Hartford and New Haven counties");
+  assert.equal(
+    countyList([county("Hartford"), county("New Haven"), county("Middlesex")]),
+    "Hartford, New Haven and Middlesex counties",
+  );
 });
 
 test("sitemapPages keeps indexable trailing-slash pages, sorted", () => {

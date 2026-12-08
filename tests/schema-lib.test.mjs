@@ -7,10 +7,11 @@ import {
 
 const site = readJson("src/_data/site.json");
 const towns = readJson("src/_data/towns.json");
+const counties = readJson("src/_data/counties.json");
 const reviews = readJson("src/_data/reviews.json");
 const services = readJson("src/_data/services.json");
 const faqs = readJson("src/_data/faqs.json");
-const base = { site, towns, reviews, services };
+const base = { site, towns, counties, reviews, services };
 const types = (graph) => graph["@graph"].map((node) => node["@type"]).flat();
 
 test("business node carries identity, area, rating and catalog", () => {
@@ -19,8 +20,11 @@ test("business node carries identity, area, rating and catalog", () => {
   assert.equal(b.name, "Renata's Cleaning Service");
   assert.equal(b.telephone, "+18607965222");
   assert.equal(b.logo, "https://renatascleaning.com/assets/brand/renatas-mark-color-512.png");
-  assert.equal(b.areaServed.length, towns.length);
+  assert.equal(b.areaServed.length, towns.length + counties.length);
   assert.equal(b.areaServed[1].name, "West Hartford, CT");
+  assert.deepEqual(b.areaServed.slice(towns.length).map((area) => area.name), [
+    "Hartford County, CT", "New Haven County, CT", "Middlesex County, CT",
+  ]);
   assert.equal(b.aggregateRating.ratingValue, "4.6");
   assert.equal(b.aggregateRating.reviewCount, "11");
   assert.equal(b.review.length, 3);
@@ -42,10 +46,11 @@ test("breadcrumbs start at Home and number from 1", () => {
 });
 
 test("service node points at the business", () => {
-  const node = serviceNode(site, services[0]);
+  const node = serviceNode(site, services[0], counties);
   assert.equal(node.name, "House Cleaning");
   assert.equal(node.url, "https://renatascleaning.com/services/house-cleaning/");
   assert.deepEqual(node.provider, { "@id": businessId(site.url) });
+  assert.deepEqual(node.areaServed.map((area) => area.name), counties.map((c) => `${c.name}, CT`));
 });
 
 test("faqPage maps questions and answers in order", () => {

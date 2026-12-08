@@ -5,6 +5,7 @@ import { readJson } from "./helpers/site.mjs";
 const services = readJson("src/_data/services.json");
 const groups = readJson("src/_data/serviceGroups.json");
 const towns = readJson("src/_data/towns.json");
+const counties = readJson("src/_data/counties.json");
 const faqs = readJson("src/_data/faqs.json");
 const reviews = readJson("src/_data/reviews.json");
 const brand = readJson("src/_data/brand.json");
@@ -59,6 +60,13 @@ test("12 towns with unique slugs and notes", () => {
   towns.forEach((t) => { assert.match(t.slug, KEBAB); assert.ok(t.name && t.note); });
 });
 
+test("3 counties with unique slugs and notes, home county first", () => {
+  assert.deepEqual(counties.map((c) => c.name), ["Hartford County", "New Haven County", "Middlesex County"]);
+  assert.equal(counties[0].name, site.county);
+  assert.equal(new Set(counties.map((c) => c.slug)).size, counties.length);
+  counties.forEach((c) => { assert.match(c.slug, KEBAB); assert.ok(c.note); });
+});
+
 test("FAQs have unique ids and exactly 3 are featured", () => {
   assert.ok(faqs.length >= 8);
   assert.equal(new Set(faqs.map((f) => f.id)).size, faqs.length);
@@ -92,6 +100,6 @@ test("nav links are root-relative with trailing slashes", () => {
 });
 
 test("no price patterns in any data file", () => {
-  const all = JSON.stringify({ services, groups, towns, faqs, reviews, site });
+  const all = JSON.stringify({ services, groups, towns, counties, faqs, reviews, site });
   assert.doesNotMatch(all, PRICE);
 });

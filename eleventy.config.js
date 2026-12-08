@@ -1,5 +1,5 @@
 import {
-  jsonLd, absoluteUrl, isoDate, createAssetUrl, createInlineAsset, serviceBySlug, whereCategory, sitemapPages,
+  jsonLd, absoluteUrl, isoDate, createAssetUrl, createInlineAsset, serviceBySlug, whereCategory, countyList, sitemapPages,
 } from "./src/_lib/filters.js";
 import { buildSchemaGraph } from "./src/_lib/schema.js";
 
@@ -27,6 +27,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isoDate", isoDate);
   eleventyConfig.addFilter("serviceBySlug", serviceBySlug);
   eleventyConfig.addFilter("whereCategory", whereCategory);
+  eleventyConfig.addFilter("countyList", countyList);
   eleventyConfig.addFilter("sitemapPages", sitemapPages);
 
   eleventyConfig.addNunjucksGlobal("buildSchema", (input) => jsonLd(buildSchemaGraph(input)));

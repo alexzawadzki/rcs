@@ -45,7 +45,7 @@
 {{ ('/assets/css/' ~ sheet ~ '.css') | inlineAsset | safe }}
   {%- endfor %}
   </style>
-  <script type="application/ld+json">{{ buildSchema({ "site": site, "towns": towns, "reviews": reviews, "services": services, "pageUrl": page.url, "breadcrumbs": breadcrumbs, "service": service, "includeFaq": faqSchema, "faqs": faqs }) | safe }}</script>
+  <script type="application/ld+json">{{ buildSchema({ "site": site, "towns": towns, "counties": counties, "reviews": reviews, "services": services, "pageUrl": page.url, "breadcrumbs": breadcrumbs, "service": service, "includeFaq": faqSchema, "faqs": faqs }) | safe }}</script>
   <script src="{{ '/assets/js/main.js' | assetUrl }}" defer></script>
 </head>
 <body>

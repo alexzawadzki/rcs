@@ -88,6 +88,6 @@ layout: layouts/base.njk
     </div>
     <p class="area-line">{{ icon("map-pin") }}<span>{{ service.name }} is available in
       {%- for t in towns %} <a href="/service-area/#{{ t.slug }}">{{ t.name }}</a>{{ "," if not loop.last }}{% endfor %}
-      and surrounding {{ site.county }} towns. <a href="/service-area/">See our full service area</a>.</span></p>
+      and surrounding towns across {{ counties | countyList }}. <a href="/service-area/">See our full service area</a>.</span></p>
   </div>
 </section>

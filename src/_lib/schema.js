@@ -11,7 +11,10 @@ const serviceUrl = (siteUrl, slug) => absolute(siteUrl, `/services/${slug}/`);
 export const businessId = (siteUrl) => `${siteUrl}/#business`;
 export const websiteId = (siteUrl) => `${siteUrl}/#website`;
 
-export function localBusiness({ site, towns, reviews, services }) {
+const countyAreas = (site, counties) =>
+  counties.map((county) => ({ "@type": "AdministrativeArea", name: `${county.name}, ${site.region}` }));
+
+export function localBusiness({ site, towns, counties, reviews, services }) {
   return {
     "@type": BUSINESS_TYPES,
     "@id": businessId(site.url),
@@ -30,7 +33,10 @@ export function localBusiness({ site, towns, reviews, services }) {
       addressCountry: "US",
     },
     geo: { "@type": "GeoCoordinates", latitude: site.geo.latitude, longitude: site.geo.longitude },
-    areaServed: towns.map((town) => ({ "@type": "City", name: `${town.name}, ${site.region}` })),
+    areaServed: [
+      ...towns.map((town) => ({ "@type": "City", name: `${town.name}, ${site.region}` })),
+      ...countyAreas(site, counties),
+    ],
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: reviews.ratingValue,
@@ -78,7 +84,7 @@ export function breadcrumbList(site, crumbs) {
   };
 }
 
-export function serviceNode(site, service) {
+export function serviceNode(site, service, counties) {
   const url = serviceUrl(site.url, service.slug);
   return {
     "@type": "Service",
@@ -88,7 +94,7 @@ export function serviceNode(site, service) {
     description: service.summary,
     url,
     provider: { "@id": businessId(site.url) },
-    areaServed: { "@type": "AdministrativeArea", name: `${site.county}, ${site.region}` },
+    areaServed: countyAreas(site, counties),
   };
 }
 
@@ -104,15 +110,15 @@ export function faqPage(site, faqs, pageUrl) {
   };
 }
 
-export function buildSchemaGraph({ site, towns, reviews, services, pageUrl, breadcrumbs, service, includeFaq, faqs }) {
+export function buildSchemaGraph({ site, towns, counties, reviews, services, pageUrl, breadcrumbs, service, includeFaq, faqs }) {
   if (!site?.url) throw new Error("buildSchemaGraph: site.url is required");
   const optional = [
     breadcrumbs?.length ? breadcrumbList(site, breadcrumbs) : null,
-    service ? serviceNode(site, service) : null,
+    service ? serviceNode(site, service, counties) : null,
     includeFaq && faqs?.length ? faqPage(site, faqs, pageUrl) : null,
   ].filter(Boolean);
   return {
     "@context": CONTEXT,
-    "@graph": [localBusiness({ site, towns, reviews, services }), webSite(site), ...optional],
+    "@graph": [localBusiness({ site, towns, counties, reviews, services }), webSite(site), ...optional],
   };
 }

@@ -100,8 +100,8 @@
   transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
 }
 .town-card:target { border-color: var(--iris); box-shadow: 0 0 0 4px var(--mist); }
-.town-card h2 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.6rem; }
-.town-card h2 .icon { width: 1.2rem; height: 1.2rem; color: var(--iris); }
+.town-card h3 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.6rem; }
+.town-card h3 .icon { width: 1.2rem; height: 1.2rem; color: var(--iris); }
 .town-card p { margin-top: 0.35rem; font-size: 0.98rem; color: var(--stone); }
 
 /* About */

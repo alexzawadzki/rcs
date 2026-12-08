@@ -110,7 +110,7 @@ function ogImageSvg() {
     return shape.width <= maxWidth ? shape : textShape(font, text, { size: (size * maxWidth) / shape.width });
   };
   const title = fit(fonts.display, FULL_NAME, 84);
-  const line2 = fit(fonts.regular, "House & office cleaning in Hartford County, CT", 38);
+  const line2 = fit(fonts.regular, "House & office cleaning in Central Connecticut", 38);
   const line3 = fit(fonts.regular, "25+ years  ·  Family-owned  ·  Insured & bonded", 28);
   const phone = textShape(fonts.medium, "(860) 796-5222", { size: 46 });
   const markSize = 104;
@@ -129,7 +129,7 @@ function ogImageSvg() {
     placedText(line3, PAD, line3Y, C.magnolia),
     placedText(phone, PAD, phoneY, C.pollen),
   ].join("");
-  return svgDoc(W, H, body, `${FULL_NAME}: house & office cleaning in Hartford County, CT`);
+  return svgDoc(W, H, body, `${FULL_NAME}: house & office cleaning in Central Connecticut`);
 }
 
 function logoMacro() {

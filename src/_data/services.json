@@ -5,9 +5,9 @@
     "icon": "home",
     "category": "residential",
     "featured": true,
-    "metaTitle": "House Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Recurring and one-time house cleaning in Hartford County, CT: weekly, bi-weekly or monthly. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
-    "h1": "House Cleaning in Hartford County, CT",
+    "metaTitle": "House Cleaning in Central CT | Renata's",
+    "metaDescription": "Recurring and one-time house cleaning in Central Connecticut: weekly, bi-weekly or monthly. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
+    "h1": "House Cleaning in Central Connecticut",
     "summary": "Recurring or one-time home cleaning: dusting, vacuuming, mopping, kitchens and bathrooms, done with real attention to detail.",
     "intro": [
       "For more than 25 years, Renata's Cleaning Service has kept homes across Hartford County clean, calm and cared for. Our house cleaning is thorough by habit: we move objects to dust the surfaces underneath them, not around them, and put everything back where it belongs.",
@@ -24,7 +24,7 @@
     "idealFor": [
       "Busy households that want a consistently clean home",
       "Families who want a trusted, familiar team",
-      "Homeowners and renters across Hartford County"
+      "Homeowners and renters across Central Connecticut"
     ],
     "scheduling": "Weekly, bi-weekly, monthly or one-time. Need to reschedule? Call or text and we'll find a new time.",
     "faqs": [
@@ -40,12 +40,12 @@
     "icon": "building",
     "category": "commercial",
     "featured": true,
-    "metaTitle": "Commercial Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Office & commercial cleaning in Hartford County, CT for offices, medical offices and retail. Insured & bonded. Free estimate: (860) 796-5222.",
-    "h1": "Commercial & Office Cleaning in Hartford County, CT",
+    "metaTitle": "Commercial Cleaning in Central CT | Renata's",
+    "metaDescription": "Office & commercial cleaning in Central Connecticut for offices, medical offices and retail. Insured & bonded. Free estimate: (860) 796-5222.",
+    "h1": "Commercial & Office Cleaning in Central Connecticut",
     "summary": "Reliable office and business cleaning on a weekly, bi-weekly or monthly schedule for offices, medical offices, retail spaces and more.",
     "intro": [
-      "A clean workplace tells clients and employees that details matter. Renata's Cleaning Service provides commercial cleaning for offices, medical offices, retail spaces and other commercial properties throughout Hartford County, with the same meticulous standard that has built our reputation over 25+ years.",
+      "A clean workplace tells clients and employees that details matter. Renata's Cleaning Service provides commercial cleaning for offices, medical offices, retail spaces and other commercial properties throughout Central Connecticut, with the same meticulous standard that has built our reputation over 25+ years.",
       "We work around your business with weekly, bi-weekly or monthly office cleaning schedules, and we're fully insured and bonded for your peace of mind."
     ],
     "included": [
@@ -60,11 +60,11 @@
       "Professional and corporate offices",
       "Medical offices",
       "Retail stores and showrooms",
-      "Other commercial properties in Hartford County"
+      "Other commercial properties in Central Connecticut"
     ],
     "scheduling": "Weekly, bi-weekly or monthly schedules tailored to your business.",
     "faqs": [
-      { "q": "What types of businesses do you clean?", "a": "We clean offices, medical offices, retail spaces and other commercial properties throughout Hartford County, CT." },
+      { "q": "What types of businesses do you clean?", "a": "We clean offices, medical offices, retail spaces and other commercial properties throughout Central Connecticut." },
       { "q": "Are you insured and bonded for commercial work?", "a": "Yes. Renata's Cleaning Service is fully insured and bonded, so your business is protected while our team is working." },
       { "q": "How do I get a commercial cleaning estimate?", "a": "Call or text (860) 796-5222 or email Renata@renatascleaning.com. We'll discuss your space and schedule and provide a free, no-obligation estimate." }
     ],
@@ -75,9 +75,9 @@
     "name": "Deep Cleaning",
     "icon": "sparkle",
     "category": "residential",
-    "metaTitle": "Deep Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Deep cleaning for homes and offices in Hartford County, CT that reaches every corner. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
-    "h1": "Deep Cleaning Services in Hartford County, CT",
+    "metaTitle": "Deep Cleaning in Central CT | Renata's",
+    "metaDescription": "Deep cleaning for homes and offices in Central Connecticut that reaches every corner. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
+    "h1": "Deep Cleaning Services in Central Connecticut",
     "summary": "A top-to-bottom clean that reaches the corners regular cleaning doesn't, ideal for seasonal resets and fresh starts.",
     "intro": [
       "Deep cleaning is our most comprehensive service: a detailed clean that reaches every corner of your home or office. It's the right choice for seasonal cleaning, before or after a move, or whenever your space needs that extra touch of perfection.",
@@ -99,7 +99,7 @@
     "scheduling": "Booked as a one-time service, or as the first visit before a recurring schedule.",
     "faqs": [
       { "q": "What's the difference between deep cleaning and regular house cleaning?", "a": "Regular house cleaning maintains your home on a schedule. Deep cleaning is more intensive and detailed, reaching corners and areas that routine visits don't cover every time." },
-      { "q": "Do you offer deep cleaning for offices?", "a": "Yes. Deep cleaning is available for both homes and commercial spaces in Hartford County." }
+      { "q": "Do you offer deep cleaning for offices?", "a": "Yes. Deep cleaning is available for both homes and commercial spaces in Central Connecticut." }
     ],
     "related": ["house-cleaning", "move-in-move-out-cleaning", "post-construction-cleaning", "carpet-cleaning"]
   },
@@ -108,9 +108,9 @@
     "name": "Move-In / Move-Out Cleaning",
     "icon": "box",
     "category": "residential",
-    "metaTitle": "Move-In/Move-Out Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Move-in & move-out cleaning in Hartford County, CT. Every surface cleaned and ready for the next chapter. Free quote: (860) 796-5222.",
-    "h1": "Move-In & Move-Out Cleaning in Hartford County, CT",
+    "metaTitle": "Move-In/Move-Out Cleaning in Central CT | Renata's",
+    "metaDescription": "Move-in & move-out cleaning in Central Connecticut. Every surface cleaned and ready for the next chapter. Free quote: (860) 796-5222.",
+    "h1": "Move-In & Move-Out Cleaning in Central Connecticut",
     "summary": "Leave your old place spotless or start fresh in your new one, with every surface cleaned and ready.",
     "intro": [
       "Moving is stressful enough. Whether you're handing over the keys or unpacking in a new home, our move-in and move-out cleaning makes sure every surface is thoroughly cleaned and ready for the next chapter.",
@@ -132,7 +132,7 @@
     ],
     "scheduling": "One-time service, scheduled around your moving date.",
     "faqs": [
-      { "q": "Do you clean apartments and condos for move-outs?", "a": "Yes. We provide move-in and move-out cleaning for houses, condos and apartments throughout Hartford County." },
+      { "q": "Do you clean apartments and condos for move-outs?", "a": "Yes. We provide move-in and move-out cleaning for houses, condos and apartments throughout Central Connecticut." },
       { "q": "When should I schedule a move-out clean?", "a": "Ideally after your belongings are moved out, when every surface is accessible. Call or text us with your moving date and we'll find a time that works." }
     ],
     "related": ["deep-cleaning", "condo-apartment-cleaning", "carpet-cleaning", "window-cleaning"]
@@ -142,12 +142,12 @@
     "name": "Condo & Apartment Cleaning",
     "icon": "apartment",
     "category": "residential",
-    "metaTitle": "Condo & Apartment Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Condo & apartment cleaning in Hartford County, CT with flexible monthly or custom schedules. Insured & bonded. Free quote: (860) 796-5222.",
-    "h1": "Condo & Apartment Cleaning in Hartford County, CT",
+    "metaTitle": "Condo & Apartment Cleaning in Central CT | Renata's",
+    "metaDescription": "Condo & apartment cleaning in Central Connecticut with flexible monthly or custom schedules. Insured & bonded. Free quote: (860) 796-5222.",
+    "h1": "Condo & Apartment Cleaning in Central Connecticut",
     "summary": "Specialized cleaning for condos and apartments, with flexible monthly or custom schedules.",
     "intro": [
-      "Condos and apartments deserve the same meticulous care as any home. We provide specialized cleaning for condos and apartments across Hartford County with flexible monthly or custom schedules.",
+      "Condos and apartments deserve the same meticulous care as any home. We provide specialized cleaning for condos and apartments across Central Connecticut with flexible monthly or custom schedules.",
       "After a thorough cleaning, our team puts things back in an organized way, so your space feels calm, not just clean."
     ],
     "included": [
@@ -174,12 +174,12 @@
     "name": "Window Cleaning",
     "icon": "window",
     "category": "specialty",
-    "metaTitle": "Window Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Window cleaning inside and out for homes and businesses in Hartford County, CT. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
-    "h1": "Window Cleaning in Hartford County, CT",
+    "metaTitle": "Window Cleaning in Central CT | Renata's",
+    "metaDescription": "Window cleaning inside and out for homes and businesses in Central Connecticut. 25+ years, insured & bonded. Free quote: (860) 796-5222.",
+    "h1": "Window Cleaning in Central Connecticut",
     "summary": "Crystal-clear windows inside and out for homes and businesses.",
     "intro": [
-      "Let the natural light shine through. Our professional window cleaning leaves windows crystal-clear inside and out for residential and commercial properties across Hartford County.",
+      "Let the natural light shine through. Our professional window cleaning leaves windows crystal-clear inside and out for residential and commercial properties across Central Connecticut.",
       "Window cleaning pairs naturally with a deep clean, a move-in or move-out clean, or regular commercial cleaning."
     ],
     "included": [
@@ -206,13 +206,13 @@
     "name": "Carpet Cleaning",
     "icon": "carpet",
     "category": "specialty",
-    "metaTitle": "Carpet Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Carpet cleaning in Hartford County, CT that lifts deep-set dirt, stains and allergens. Insured & bonded. Free quote: (860) 796-5222.",
-    "h1": "Carpet Cleaning in Hartford County, CT",
+    "metaTitle": "Carpet Cleaning in Central CT | Renata's",
+    "metaDescription": "Carpet cleaning in Central Connecticut that lifts deep-set dirt, stains and allergens. Insured & bonded. Free quote: (860) 796-5222.",
+    "h1": "Carpet Cleaning in Central Connecticut",
     "summary": "Refresh your carpets by removing deep-set dirt, stains and allergens.",
     "intro": [
       "Carpets hold on to more than you can see. Our carpet cleaning removes deep-set dirt, stains and allergens to refresh and revitalize your floors and restore them to their best.",
-      "We clean carpets in homes and commercial spaces throughout Hartford County."
+      "We clean carpets in homes and commercial spaces throughout Central Connecticut."
     ],
     "included": [
       "Removal of deep-set dirt",
@@ -229,7 +229,7 @@
     "scheduling": null,
     "faqs": [
       { "q": "Can carpet cleaning remove stains?", "a": "Our carpet cleaning targets deep-set dirt, stains and allergens. Results depend on the type and age of the stain, so ask us about yours when you request a quote." },
-      { "q": "Do you clean carpets in offices?", "a": "Yes. Carpet cleaning is available for both homes and commercial spaces in Hartford County." }
+      { "q": "Do you clean carpets in offices?", "a": "Yes. Carpet cleaning is available for both homes and commercial spaces in Central Connecticut." }
     ],
     "related": ["deep-cleaning", "house-cleaning", "commercial-cleaning", "move-in-move-out-cleaning"]
   },
@@ -238,9 +238,9 @@
     "name": "Post-Construction Cleaning",
     "icon": "hammer",
     "category": "specialty",
-    "metaTitle": "Post-Construction Cleaning in Hartford County, CT | Renata's",
-    "metaDescription": "Post-construction cleaning in Hartford County, CT. We clear the dust and mess after your renovation. Insured & bonded. Call (860) 796-5222.",
-    "h1": "Post-Construction Cleaning in Hartford County, CT",
+    "metaTitle": "Post-Construction Cleaning in Central CT | Renata's",
+    "metaDescription": "Post-construction cleaning in Central Connecticut. We clear the dust and mess after your renovation. Insured & bonded. Call (860) 796-5222.",
+    "h1": "Post-Construction Cleaning in Central Connecticut",
     "summary": "Heavy-duty cleanup after renovation or construction, so you can enjoy your new space.",
     "intro": [
       "Renovation complete? We handle the heavy-duty cleanup so you can enjoy your newly transformed space without the dust, debris and construction mess.",
@@ -262,7 +262,7 @@
     "scheduling": null,
     "faqs": [
       { "q": "When should post-construction cleaning be scheduled?", "a": "After the construction work is finished. Call or text us with your project timeline and we'll plan the cleanup around it." },
-      { "q": "Do you clean after commercial renovations?", "a": "Yes. Post-construction cleaning is available for residential and commercial properties in Hartford County." }
+      { "q": "Do you clean after commercial renovations?", "a": "Yes. Post-construction cleaning is available for residential and commercial properties in Central Connecticut." }
     ],
     "related": ["deep-cleaning", "window-cleaning", "carpet-cleaning", "commercial-cleaning"]
   }

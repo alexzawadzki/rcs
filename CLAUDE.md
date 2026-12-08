@@ -46,5 +46,6 @@ Cloudflare Workers Builds (Worker `rcs`, account `Renatas Cleaning Service`, id 
 - No pricing anywhere; tests fail on `$` followed by a digit.
 - Copy only states facts the owner has confirmed (spec §2: `docs/superpowers/specs/2026-09-29-site-redesign-design.md`).
 - Titles ≤ 60 chars, descriptions 120–160 chars, exactly one `<h1>` per page, internal links end in `/`.
+- Region wording: titles say "Central CT", headings and descriptions say "Central Connecticut". The counties served come from `counties.json` through the `countyList` filter; `site.county` is the home county and is only used for the Hartford County town list and history copy.
 - The FAQPage schema is generated from `faqs.json`, so the visible FAQ and schema cannot drift.
 - `src/404.njk` must keep producing `/404.html`; `wrangler.jsonc` serves it (with a 404 status) for every unknown URL.
